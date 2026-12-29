@@ -10,6 +10,7 @@
       <a href="{{ '/01_manifesto_ru/' | relative_url }}">Русский</a>
       <a href="{{ '/06_short_glossary_en/' | relative_url }}">English Glossary</a>
       <a href="{{ '/06_short_glossary_ru/' | relative_url }}">Русский словарь</a>
-    </nav>
+    {% if page.layout == "home" %}  <a class="tg-nav" href="https://t.me/tuai_school" target="_blank" rel="me noopener" title="Engineering Philosophy | Yakov Feldman">Telegram channel</a>
+    {% endif %}</nav>
   </div>
 </header>
